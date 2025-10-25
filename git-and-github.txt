@@ -1,0 +1,3 @@
+I learned that git remote remove is used to delete a connection to a remote repository.
+The git add command stages files, preparing them for the next commit.
+I used git branch <name> to create a new branch.
