@@ -1,3 +1,3 @@
-I learned that git remote remove is used to delete a connection to a remote repository.
-The git add command stages files, preparing them for the next commit.
-I used git branch <name> to create a new branch.
+1. GitHub is a web platform for hosting and collaborating on Git repositories.
+2. I used GitHub to create the new remote repository for this project.
+3. Pull Requests (PRs) are the core feature for merging code on GitHub.
